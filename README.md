@@ -1,4 +1,5 @@
 <img width="1400" height="691" alt="1_Eb_SGByDs5gK0DLjP7X-gw" src="https://github.com/user-attachments/assets/e8ff92a8-ddc0-476c-8355-d94d0c71e6a1" />
+
 # AWS Hyperscaler Learning Hub ☁️
 
 A beginner-to-architect guide to Amazon Web Services, written for people starting from zero. It is the sibling of the [GCP Hyperscaler Learning Hub](https://github.com/tusquake/GCP-HyperScaler) and uses the same format.
@@ -15,7 +16,7 @@ Plus a real-world example, clean-up steps, common mistakes, check-yourself quest
 
 ## Status
 
-3 of 134 topics are written so far. The rest are marked _coming soon_ and are being added.
+17 of 134 topics are written so far. The rest are marked _coming soon_ and are being added.
 
 ## Free-tier safety
 
@@ -26,33 +27,33 @@ Hands-on labs say what they cost and end with a clean-up. Set up a budget alert 
 ### Section 01: AWS Fundamentals
 - **[001. What is AWS?](01-aws-fundamentals/001-what-is-aws/README.md)** - Amazon Web Services (AWS) is a huge menu of rented computing services (servers, storage, databases, networks, AI) that you use over the internet and pay for only while you use them.
 - **[002. Why AWS is used](01-aws-fundamentals/002-why-aws-is-used/README.md)** - The real reasons companies pick AWS (speed, scale, reach, breadth, pricing options) and the honest cases where it is not the best choice.
-- 003. Cloud Computing Fundamentals - _coming soon_
-- 004. Global Infrastructure Regions And Azs - _coming soon_
-- 005. Setup Free Account And Free Tier - _coming soon_
+- **[003. Cloud Computing Fundamentals](01-aws-fundamentals/003-cloud-computing-fundamentals/README.md)** - Cloud computing means renting IT resources (servers, storage, databases) over the internet on demand and paying for what you use. This topic explains the core ideas behind every AWS service.
+- **[004. Global Infrastructure: Regions and Availability Zones](01-aws-fundamentals/004-global-infrastructure-regions-and-azs/README.md)** - AWS is built from Regions (geographic areas), each made of several isolated Availability Zones. You choose where your resources live, and spreading across zones is how you survive failures.
+- **[005. Setup: Free Account and Free Tier](01-aws-fundamentals/005-setup-free-account-and-free-tier/README.md)** - How to open a safe AWS account, lock the root user, understand the Free Tier plans (free plan vs paid plan, credits, always-free), and set alerts so practice never surprises you.
 - 006. Console Cli And Cloudshell - _coming soon_
 - **[007. AWS Accounts and Organizations](01-aws-fundamentals/007-accounts-and-organizations/README.md)** - An AWS account is the basic container for resources, billing and security. AWS Organizations groups many accounts under one roof with shared billing, guardrails and central control.
 - 008. Billing And Cost Basics - _coming soon_
 - 009. Shared Responsibility Model - _coming soon_
-- 010. Service Quotas And Limits - _coming soon_
-- 011. Tags Arns And Naming - _coming soon_
+- **[010. Service Quotas and Limits](01-aws-fundamentals/010-service-quotas-and-limits/README.md)** - Service quotas are the built-in caps AWS puts on your account (how many VPCs, vCPUs, roles and so on). Learn to see them, watch them and raise them before they block a launch.
+- **[011. Tags, ARNs and Naming](01-aws-fundamentals/011-tags-arns-and-naming/README.md)** - ARNs are the unique address of every AWS resource, tags are sticky labels you attach to them, and naming rules keep both tidy. You use all three daily for permissions, cost reports and automation.
 
 ### Section 02: IAM & Identity
-- 012. Iam Fundamentals - _coming soon_
-- 013. Users And Groups - _coming soon_
+- **[012. IAM Fundamentals](02-iam-and-identity/012-iam-fundamentals/README.md)** - IAM (Identity and Access Management) decides who can sign in to your AWS account and what they are allowed to do. Every AWS request passes through it, so you learn it first.
+- **[013. IAM Users and Groups](02-iam-and-identity/013-users-and-groups/README.md)** - An IAM user is a named identity with its own sign-in or access keys, and a group is a folder of users that share permissions. Learn them to understand legacy accounts and to do clean, safe setup.
 - 014. Roles And Sts - _coming soon_
 - 015. Policies And Json - _coming soon_
-- 016. Permissions Boundaries And Scps - _coming soon_
-- 017. Identity Center Sso - _coming soon_
-- 018. Access Keys And Best Practices - _coming soon_
+- **[016. Permissions Boundaries and SCPs](02-iam-and-identity/016-permissions-boundaries-and-scps/README.md)** - Permissions boundaries and Service Control Policies (SCPs) are guardrails that set the maximum permissions an identity or a whole account can ever have, no matter what other policies say.
+- **[017. IAM Identity Center (SSO)](02-iam-and-identity/017-identity-center-sso/README.md)** - IAM Identity Center is the recommended way for people to sign in once and get temporary access to many AWS accounts and applications, using permission sets instead of IAM users.
+- **[018. Access Keys and Best Practices](02-iam-and-identity/018-access-keys-and-best-practices/README.md)** - Access keys are long-lived passwords for programs. They are the number one way AWS accounts get breached, so learn how they work, how to avoid them, and how to handle the ones you cannot avoid.
 - 019. Cross Account Access - _coming soon_
 - 020. Access Analyzer And Least Privilege - _coming soon_
 
 ### Section 03: Networking / VPC
 - 021. Vpc - _coming soon_
-- 022. Subnets Route Tables And Gateways - _coming soon_
-- 023. Security Groups And Nacls - _coming soon_
-- 024. Nat Gateway - _coming soon_
-- 025. Route53 - _coming soon_
+- **[022. Subnets, Route Tables and Gateways](03-networking-vpc/022-subnets-route-tables-and-gateways/README.md)** - Subnets slice your VPC into rooms, route tables are the road signs that say where traffic goes, and gateways are the doors to the internet or other networks.
+- **[023. Security Groups and Network ACLs](03-networking-vpc/023-security-groups-and-nacls/README.md)** - Security groups and network ACLs are AWS's two built-in firewalls: security groups guard each server, network ACLs guard each subnet.
+- **[024. NAT Gateway](03-networking-vpc/024-nat-gateway/README.md)** - A NAT gateway lets servers in a private subnet start connections to the internet (updates, APIs) while keeping the internet from starting connections back to them.
+- **[025. Route 53](03-networking-vpc/025-route53/README.md)** - Route 53 is AWS's DNS service: it turns names like www.example.com into IP addresses, routes users to the best endpoint, checks health, and can register domains.
 - 026. Elastic Load Balancing - _coming soon_
 - 027. Cloudfront And Global Accelerator - _coming soon_
 - 028. Vpc Peering - _coming soon_
