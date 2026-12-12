@@ -1,3 +1,4 @@
+<img width="1400" height="691" alt="1_Eb_SGByDs5gK0DLjP7X-gw" src="https://github.com/user-attachments/assets/e8ff92a8-ddc0-476c-8355-d94d0c71e6a1" />
 # AWS Hyperscaler Learning Hub ☁️
 
 A beginner-to-architect guide to Amazon Web Services, written for people starting from zero. It is the sibling of the [GCP Hyperscaler Learning Hub](https://github.com/tusquake/GCP-HyperScaler) and uses the same format.
