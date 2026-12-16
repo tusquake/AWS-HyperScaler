@@ -16,7 +16,7 @@ Plus a real-world example, clean-up steps, common mistakes, check-yourself quest
 
 ## Status
 
-17 of 134 topics are written so far. The rest are marked _coming soon_ and are being added.
+134 of 134 topics are written so far. The rest are marked _coming soon_ and are being added.
 
 ## Free-tier safety
 
@@ -30,162 +30,162 @@ Hands-on labs say what they cost and end with a clean-up. Set up a budget alert 
 - **[003. Cloud Computing Fundamentals](01-aws-fundamentals/003-cloud-computing-fundamentals/README.md)** - Cloud computing means renting IT resources (servers, storage, databases) over the internet on demand and paying for what you use. This topic explains the core ideas behind every AWS service.
 - **[004. Global Infrastructure: Regions and Availability Zones](01-aws-fundamentals/004-global-infrastructure-regions-and-azs/README.md)** - AWS is built from Regions (geographic areas), each made of several isolated Availability Zones. You choose where your resources live, and spreading across zones is how you survive failures.
 - **[005. Setup: Free Account and Free Tier](01-aws-fundamentals/005-setup-free-account-and-free-tier/README.md)** - How to open a safe AWS account, lock the root user, understand the Free Tier plans (free plan vs paid plan, credits, always-free), and set alerts so practice never surprises you.
-- 006. Console Cli And Cloudshell - _coming soon_
+- **[006. Console, CLI and CloudShell](01-aws-fundamentals/006-console-cli-and-cloudshell/README.md)** - The three ways to talk to AWS: click in the web Console, type commands with the AWS CLI, or use CloudShell, a free browser terminal that already has the CLI and your login ready.
 - **[007. AWS Accounts and Organizations](01-aws-fundamentals/007-accounts-and-organizations/README.md)** - An AWS account is the basic container for resources, billing and security. AWS Organizations groups many accounts under one roof with shared billing, guardrails and central control.
-- 008. Billing And Cost Basics - _coming soon_
-- 009. Shared Responsibility Model - _coming soon_
+- **[008. Billing and Cost Basics](01-aws-fundamentals/008-billing-and-cost-basics/README.md)** - How AWS charges you, how to see where the money goes, and the few guardrails (budgets, alerts, tags) that stop a surprise bill. Set these up on day one.
+- **[009. Shared Responsibility Model](01-aws-fundamentals/009-shared-responsibility-model/README.md)** - AWS secures the cloud itself (buildings, hardware, core software). You secure what you put in the cloud (data, access, configuration). Knowing the line stops most security mistakes.
 - **[010. Service Quotas and Limits](01-aws-fundamentals/010-service-quotas-and-limits/README.md)** - Service quotas are the built-in caps AWS puts on your account (how many VPCs, vCPUs, roles and so on). Learn to see them, watch them and raise them before they block a launch.
 - **[011. Tags, ARNs and Naming](01-aws-fundamentals/011-tags-arns-and-naming/README.md)** - ARNs are the unique address of every AWS resource, tags are sticky labels you attach to them, and naming rules keep both tidy. You use all three daily for permissions, cost reports and automation.
 
 ### Section 02: IAM & Identity
 - **[012. IAM Fundamentals](02-iam-and-identity/012-iam-fundamentals/README.md)** - IAM (Identity and Access Management) decides who can sign in to your AWS account and what they are allowed to do. Every AWS request passes through it, so you learn it first.
 - **[013. IAM Users and Groups](02-iam-and-identity/013-users-and-groups/README.md)** - An IAM user is a named identity with its own sign-in or access keys, and a group is a folder of users that share permissions. Learn them to understand legacy accounts and to do clean, safe setup.
-- 014. Roles And Sts - _coming soon_
-- 015. Policies And Json - _coming soon_
+- **[014. IAM Roles and STS](02-iam-and-identity/014-roles-and-sts/README.md)** - An IAM role is an identity with no password that anyone (or any service) you trust can temporarily "put on". STS hands out the short-lived credentials that make it work.
+- **[015. IAM Policies and JSON](02-iam-and-identity/015-policies-and-json/README.md)** - A policy is a JSON document that says who may do what on which resource, under which conditions. Every AWS permission decision is made by reading policies.
 - **[016. Permissions Boundaries and SCPs](02-iam-and-identity/016-permissions-boundaries-and-scps/README.md)** - Permissions boundaries and Service Control Policies (SCPs) are guardrails that set the maximum permissions an identity or a whole account can ever have, no matter what other policies say.
 - **[017. IAM Identity Center (SSO)](02-iam-and-identity/017-identity-center-sso/README.md)** - IAM Identity Center is the recommended way for people to sign in once and get temporary access to many AWS accounts and applications, using permission sets instead of IAM users.
 - **[018. Access Keys and Best Practices](02-iam-and-identity/018-access-keys-and-best-practices/README.md)** - Access keys are long-lived passwords for programs. They are the number one way AWS accounts get breached, so learn how they work, how to avoid them, and how to handle the ones you cannot avoid.
-- 019. Cross Account Access - _coming soon_
-- 020. Access Analyzer And Least Privilege - _coming soon_
+- **[019. Cross-Account Access](02-iam-and-identity/019-cross-account-access/README.md)** - How one AWS account safely lets people or services from another account use its resources, using role assumption, resource-based policies, Organizations conditions and sharing tools.
+- **[020. IAM Access Analyzer and Least Privilege](02-iam-and-identity/020-access-analyzer-and-least-privilege/README.md)** - Access Analyzer finds who outside your account can reach your resources, spots permissions nobody uses, and helps you write tighter policies, so you reach least privilege with evidence, not guesses.
 
 ### Section 03: Networking / VPC
-- 021. Vpc - _coming soon_
+- **[021. VPC (Virtual Private Cloud)](03-networking-vpc/021-vpc/README.md)** - A VPC is your own private, isolated network inside one AWS Region, where your servers, containers and databases get private IP addresses and you decide what can talk to what.
 - **[022. Subnets, Route Tables and Gateways](03-networking-vpc/022-subnets-route-tables-and-gateways/README.md)** - Subnets slice your VPC into rooms, route tables are the road signs that say where traffic goes, and gateways are the doors to the internet or other networks.
 - **[023. Security Groups and Network ACLs](03-networking-vpc/023-security-groups-and-nacls/README.md)** - Security groups and network ACLs are AWS's two built-in firewalls: security groups guard each server, network ACLs guard each subnet.
 - **[024. NAT Gateway](03-networking-vpc/024-nat-gateway/README.md)** - A NAT gateway lets servers in a private subnet start connections to the internet (updates, APIs) while keeping the internet from starting connections back to them.
 - **[025. Route 53](03-networking-vpc/025-route53/README.md)** - Route 53 is AWS's DNS service: it turns names like www.example.com into IP addresses, routes users to the best endpoint, checks health, and can register domains.
-- 026. Elastic Load Balancing - _coming soon_
-- 027. Cloudfront And Global Accelerator - _coming soon_
-- 028. Vpc Peering - _coming soon_
-- 029. Transit Gateway - _coming soon_
-- 030. Privatelink And Vpc Endpoints - _coming soon_
-- 031. Site To Site Vpn - _coming soon_
-- 032. Direct Connect - _coming soon_
-- 033. Vpc Flow Logs And Reachability Analyzer - _coming soon_
+- **[026. Elastic Load Balancing (ALB, NLB, GWLB)](03-networking-vpc/026-elastic-load-balancing/README.md)** - Elastic Load Balancing spreads incoming traffic across many servers or containers, checks which ones are healthy, and gives clients one stable address. Use it in front of any app that runs on more than one target.
+- **[027. CloudFront and Global Accelerator](03-networking-vpc/027-cloudfront-and-global-accelerator/README.md)** - CloudFront is AWS's content delivery network that caches your content close to users. Global Accelerator gives your app two fixed IPs and routes users over the AWS backbone. Use them to make global apps faster and safer.
+- **[028. VPC Peering](03-networking-vpc/028-vpc-peering/README.md)** - VPC peering connects two VPCs with a private link so resources can talk using private IP addresses. Use it for a few simple, direct VPC-to-VPC connections, in one or many accounts or regions.
+- **[029. Transit Gateway](03-networking-vpc/029-transit-gateway/README.md)** - Transit Gateway is a regional cloud router that connects many VPCs, VPNs and Direct Connect links through one hub. Use it when peering every VPC to every other VPC becomes unmanageable.
+- **[030. PrivateLink and VPC Endpoints](03-networking-vpc/030-privatelink-and-vpc-endpoints/README.md)** - VPC endpoints let your VPC reach AWS services (and other people's services) over private IPs without using the internet. PrivateLink is the technology behind interface endpoints and for sharing your own service privately.
+- **[031. Site-to-Site VPN](03-networking-vpc/031-site-to-site-vpn/README.md)** - AWS Site-to-Site VPN builds an encrypted IPsec tunnel over the internet between your office or data center and your AWS network. Use it for quick, cheap hybrid connectivity or as a backup for Direct Connect.
+- **[032. Direct Connect](03-networking-vpc/032-direct-connect/README.md)** - AWS Direct Connect is a dedicated private network link between your data center and AWS, bypassing the public internet. Use it for steady high bandwidth, low and predictable latency, and lower data-out cost.
+- **[033. VPC Flow Logs and Reachability Analyzer](03-networking-vpc/033-vpc-flow-logs-and-reachability-analyzer/README.md)** - Flow Logs record who talked to whom on your network (accepted or rejected). Reachability Analyzer tests whether a path between two points is open by reading your configuration. Together they answer "why can't A reach B?"
 
 ### Section 04: Compute
-- 034. Ec2 - _coming soon_
-- 035. Instance Types And Purchasing Options - _coming soon_
-- 036. Amis And User Data - _coming soon_
-- 037. Ebs Volumes - _coming soon_
-- 038. Ebs Snapshots - _coming soon_
-- 039. Ssm Session Manager - _coming soon_
-- 040. Launch Templates - _coming soon_
-- 041. Auto Scaling Groups - _coming soon_
-- 042. Elastic Beanstalk - _coming soon_
-- 043. Aws Batch - _coming soon_
+- **[034. EC2 (Elastic Compute Cloud)](04-compute/034-ec2/README.md)** - EC2 rents you virtual servers by the second in AWS, so you can run any software on a machine you control without buying hardware.
+- **[035. Instance Types and Purchasing Options](04-compute/035-instance-types-and-purchasing-options/README.md)** - Instance types decide how big and what shape your EC2 server is; purchasing options decide how you pay for it (On-Demand, Savings Plans, Spot and more).
+- **[036. AMIs and User Data](04-compute/036-amis-and-user-data/README.md)** - An AMI is the saved disk image an EC2 instance boots from, and user data is a script that runs on first boot to finish setting the server up.
+- **[037. EBS Volumes (Elastic Block Store)](04-compute/037-ebs-volumes/README.md)** - EBS gives your EC2 instances durable network disks that you can resize, encrypt, back up and move between instances in the same Availability Zone.
+- **[038. EBS Snapshots](04-compute/038-ebs-snapshots/README.md)** - An EBS snapshot is a point-in-time backup of a volume, stored safely in S3 and used to restore, copy or move disks across AZs, Regions and accounts.
+- **[039. Systems Manager Session Manager](04-compute/039-ssm-session-manager/README.md)** - Session Manager lets you open a shell on an EC2 instance (or other managed machine) through AWS, with no open SSH port, no key pair and a full audit trail.
+- **[040. Launch Templates](04-compute/040-launch-templates/README.md)** - A launch template saves all the settings for starting an EC2 instance (AMI, type, network, disks, role, user data) as a versioned, reusable recipe used by you and by Auto Scaling.
+- **[041. Auto Scaling Groups](04-compute/041-auto-scaling-groups/README.md)** - An Auto Scaling group keeps the right number of EC2 instances running across Availability Zones, replacing unhealthy ones and adding or removing capacity as demand changes.
+- **[042. AWS Elastic Beanstalk](04-compute/042-elastic-beanstalk/README.md)** - Elastic Beanstalk is AWS's "upload your code and we build the servers around it" service. It creates EC2 servers, a load balancer and auto scaling for you, and you keep full access to them.
+- **[043. AWS Batch](04-compute/043-aws-batch/README.md)** - AWS Batch runs large piles of queued jobs (like video conversion or simulations) as containers. It starts the right amount of compute, runs the jobs, then scales back to zero.
 
 ### Section 05: Storage & Databases
-- 044. S3 - _coming soon_
-- 045. S3 Storage Classes - _coming soon_
-- 046. S3 Lifecycle And Versioning - _coming soon_
-- 047. S3 Security And Encryption - _coming soon_
-- 048. S3 Replication And Performance - _coming soon_
-- 049. Efs And Fsx - _coming soon_
-- 050. Datasync And Transfer Family - _coming soon_
-- 051. Aws Backup - _coming soon_
-- 052. Choosing A Database - _coming soon_
-- 053. Rds - _coming soon_
-- 054. Aurora - _coming soon_
-- 055. Dynamodb - _coming soon_
-- 056. Elasticache And Memorydb - _coming soon_
-- 057. Specialty Databases - _coming soon_
-- 058. Database Migration Service - _coming soon_
+- **[044. Amazon S3 (Simple Storage Service)](05-storage-and-databases/044-s3/README.md)** - Amazon S3 is AWS's object storage: a nearly unlimited place to keep files (called objects) in buckets, reachable over the internet or privately, with very high durability. Use it for almost any file, backup, website asset, or data lake.
+- **[045. S3 Storage Classes](05-storage-and-databases/045-s3-storage-classes/README.md)** - S3 storage classes let you pay less for data you rarely touch and more for data you use all the time. You pick a class per object, or let Intelligent-Tiering pick for you.
+- **[046. S3 Lifecycle and Versioning](05-storage-and-databases/046-s3-lifecycle-and-versioning/README.md)** - Versioning keeps every old copy of an object so mistakes can be undone. Lifecycle rules automatically move objects to cheaper storage and delete what you no longer need.
+- **[047. S3 Security and Encryption](05-storage-and-databases/047-s3-security-and-encryption/README.md)** - How to decide who can touch your S3 data (IAM, bucket policies, Block Public Access) and how to keep it unreadable to anyone who should not see it (encryption with S3 keys or KMS keys).
+- **[048. S3 Replication and Performance](05-storage-and-databases/048-s3-replication-and-performance/README.md)** - Replication automatically copies S3 objects to another bucket (same or different Region or account) for safety and speed. Performance tuning makes uploads and downloads fast at any scale.
+- **[049. Amazon EFS and Amazon FSx](05-storage-and-databases/049-efs-and-fsx/README.md)** - EFS and FSx are managed shared file systems you mount like a network drive. EFS is simple elastic NFS for Linux. FSx offers four specialised file systems (Windows, Lustre, NetApp ONTAP, OpenZFS).
+- **[050. DataSync and Transfer Family](05-storage-and-databases/050-datasync-and-transfer-family/README.md)** - DataSync is a managed service that copies large amounts of data between your storage and AWS fast. Transfer Family gives partners a managed SFTP/FTPS/FTP/AS2 front door that lands files in S3 or EFS.
+- **[051. AWS Backup](05-storage-and-databases/051-aws-backup/README.md)** - AWS Backup is one central place to schedule, store, copy, lock and restore backups for many AWS services (EBS, RDS, DynamoDB, EFS, S3 and more) using rules instead of scripts.
+- **[052. Choosing a Database](05-storage-and-databases/052-choosing-a-database/README.md)** - AWS offers more than a dozen database services. This module teaches the questions to ask (data shape, access pattern, scale, consistency) so you can pick the right one instead of guessing.
+- **[053. RDS](05-storage-and-databases/053-rds/README.md)** - Amazon RDS is a managed relational database service. AWS runs the servers, backups, patching and failover for MySQL, PostgreSQL, MariaDB, SQL Server, Oracle and Db2, so you only use the database.
+- **[054. Aurora](05-storage-and-databases/054-aurora/README.md)** - Amazon Aurora is AWS's cloud-built relational database, compatible with MySQL and PostgreSQL. It keeps data in a shared, self-healing storage layer and adds fast failover, many readers and a serverless option.
+- **[055. DynamoDB](05-storage-and-databases/055-dynamodb/README.md)** - Amazon DynamoDB is a serverless NoSQL database that gives single-digit-millisecond reads and writes at any scale. You design tables around the questions you ask, and AWS handles servers, scaling and replication.
+- **[056. ElastiCache and MemoryDB](05-storage-and-databases/056-elasticache-and-memorydb/README.md)** - ElastiCache is a managed in-memory cache (Valkey, Redis OSS, Memcached) that makes reads microsecond-fast. MemoryDB is a Valkey/Redis-compatible in-memory database that is durable, so it can be your primary store.
+- **[057. Specialty Databases](05-storage-and-databases/057-specialty-databases/README.md)** - Besides relational and key-value, AWS has purpose-built databases: DocumentDB (documents), Neptune (graphs), Keyspaces (Cassandra), Timestream for InfluxDB (time series), OpenSearch (search) and Aurora DSQL (global SQL).
+- **[058. Database Migration Service (DMS)](05-storage-and-databases/058-database-migration-service/README.md)** - AWS DMS moves data from one database to another (same engine or different) while the source keeps running, so you can migrate to AWS, switch engines, or keep two stores in sync with little downtime.
 
 ### Section 06: Containers & Kubernetes (ECS, EKS)
-- 059. Container Fundamentals - _coming soon_
-- 060. Ecr - _coming soon_
-- 061. Ecs Overview - _coming soon_
-- 062. Ecs On Fargate - _coming soon_
-- 063. Eks Overview And Architecture - _coming soon_
-- 064. Eks Node Groups And Fargate - _coming soon_
-- 065. Eks Networking And Ingress - _coming soon_
-- 066. Eks Storage - _coming soon_
-- 067. Eks Security Irsa And Pod Identity - _coming soon_
-- 068. Eks Autoscaling And Karpenter - _coming soon_
-- 069. Ecs Vs Eks Vs App Runner - _coming soon_
+- **[059. Container Fundamentals](06-containers-and-kubernetes/059-container-fundamentals/README.md)** - A container packs your app and everything it needs into one portable box that runs the same on a laptop, a server, or AWS. This topic teaches the ideas before you use ECS or EKS.
+- **[060. Amazon ECR (Elastic Container Registry)](06-containers-and-kubernetes/060-ecr/README.md)** - ECR is AWS's private warehouse for container images. You push images in, and ECS, EKS, Lambda and App Runner pull them out securely.
+- **[061. Amazon ECS Overview](06-containers-and-kubernetes/061-ecs-overview/README.md)** - ECS (Elastic Container Service) is AWS's own container orchestrator. You describe your containers, and ECS starts them, keeps them running, replaces failed ones, and connects them to load balancers.
+- **[062. ECS on Fargate](06-containers-and-kubernetes/062-ecs-on-fargate/README.md)** - Fargate lets you run ECS containers with no servers to manage. You say how much CPU and memory a task needs, and AWS finds room for it, runs it in isolation, and bills you by the second.
+- **[063. EKS Overview and Architecture](06-containers-and-kubernetes/063-eks-overview-and-architecture/README.md)** - EKS (Elastic Kubernetes Service) is AWS's managed Kubernetes. AWS runs the Kubernetes brain (control plane) for you, and you bring the worker machines and your apps.
+- **[064. EKS Node Groups and Fargate](06-containers-and-kubernetes/064-eks-node-groups-and-fargate/README.md)** - Pods need machines to run on. This topic covers your choices for those machines in EKS: managed node groups, self-managed nodes, Fargate profiles, and a short look at Auto Mode.
+- **[065. EKS Networking and Ingress](06-containers-and-kubernetes/065-eks-networking-and-ingress/README.md)** - How pods get IP addresses, how they talk to each other and to AWS, and how outside traffic reaches them through load balancers (Ingress, Services, Gateway API) on EKS.
+- **[066. EKS Storage (EBS, EFS, FSx and S3 for Pods)](06-containers-and-kubernetes/066-eks-storage/README.md)** - Pods die and move, so their disk must live outside them. EKS storage means using CSI drivers to attach EBS, EFS, FSx or S3 to pods through PersistentVolumes.
+- **[067. EKS Security: IRSA and Pod Identity](06-containers-and-kubernetes/067-eks-security-irsa-and-pod-identity/README.md)** - How to give one pod its own small set of AWS permissions (an IAM role) without sharing keys or the node's power. Two ways: IRSA (older, OIDC-based) and EKS Pod Identity (newer, simpler).
+- **[068. EKS Autoscaling and Karpenter](06-containers-and-kubernetes/068-eks-autoscaling-and-karpenter/README.md)** - Autoscaling on EKS happens at two levels: pods (HPA, KEDA, VPA) and nodes (Cluster Autoscaler, Karpenter, EKS Auto Mode). Karpenter launches right-sized EC2 nodes in seconds when pods cannot fit.
+- **[069. ECS vs EKS vs App Runner (and ECS Express Mode)](06-containers-and-kubernetes/069-ecs-vs-eks-vs-app-runner/README.md)** - A decision guide for running containers on AWS: ECS for simple AWS-native orchestration, EKS for Kubernetes, App Runner (closed to new customers) and its successor ECS Express Mode for the easiest web service deployments.
 
 ### Section 07: Serverless & Event-Driven
-- 070. Lambda Basics - _coming soon_
-- 071. Lambda Advanced - _coming soon_
-- 072. Api Gateway - _coming soon_
-- 073. Step Functions - _coming soon_
-- 074. Eventbridge - _coming soon_
-- 075. Sqs - _coming soon_
-- 076. Sns - _coming soon_
-- 077. Kinesis Streams - _coming soon_
-- 078. Event Driven Architectures - _coming soon_
+- **[070. Lambda Basics](07-serverless-event-driven/070-lambda-basics/README.md)** - AWS Lambda runs your code only when something happens (a request, a file upload, a message) and bills you only for the milliseconds it runs. No servers to manage.
+- **[071. Lambda Advanced](07-serverless-event-driven/071-lambda-advanced/README.md)** - Make Lambda production-ready: concurrency control, cold-start fixes, versions and aliases, layers and containers, VPC and databases, error handling, plus newer modes (Managed Instances, durable functions).
+- **[072. API Gateway](07-serverless-event-driven/072-api-gateway/README.md)** - Amazon API Gateway is the managed front door for your APIs. It receives HTTP or WebSocket requests, checks who is calling, applies limits, and forwards them to Lambda, containers or any HTTP backend.
+- **[073. Step Functions](07-serverless-event-driven/073-step-functions/README.md)** - AWS Step Functions lets you draw a multi-step process as a state machine. It runs each step in order, retries failures, waits as long as needed, and shows you exactly where every run is.
+- **[074. Amazon EventBridge](07-serverless-event-driven/074-eventbridge/README.md)** - EventBridge is a serverless event router: services and apps publish events to a bus, rules match them by pattern, and matching events are delivered to targets such as Lambda, SQS or Step Functions.
+- **[075. Amazon SQS (Simple Queue Service)](07-serverless-event-driven/075-sqs/README.md)** - SQS is a fully managed message queue: producers drop messages in, workers pull them out at their own pace, so parts of your system stay decoupled and can absorb traffic spikes.
+- **[076. Amazon SNS (Simple Notification Service)](07-serverless-event-driven/076-sns/README.md)** - SNS is a publish/subscribe service: you publish one message to a topic and SNS pushes copies to every subscriber (SQS, Lambda, HTTPS, email, SMS, mobile push).
+- **[077. Amazon Kinesis Data Streams](07-serverless-event-driven/077-kinesis-streams/README.md)** - Kinesis Data Streams is a managed, ordered, replayable log of records: many producers write in real time and many consumers read at their own position, for logs, clickstreams, IoT and analytics.
+- **[078. Event-Driven Architectures on AWS](07-serverless-event-driven/078-event-driven-architectures/README.md)** - Event-driven architecture builds systems from small services that announce facts ("order placed") and react to facts, using EventBridge, SNS, SQS, Kinesis, Lambda and Step Functions instead of calling each other directly.
 
 ### Section 08: Infrastructure as Code
-- 079. Cloudformation - _coming soon_
-- 080. Cdk - _coming soon_
-- 081. Terraform On Aws - _coming soon_
-- 082. Sam And Other Iac Options - _coming soon_
+- **[079. AWS CloudFormation](08-infrastructure-as-code/079-cloudformation/README.md)** - CloudFormation is AWS's native infrastructure-as-code service: you describe resources in a YAML or JSON template, and it creates, updates and deletes them together as one unit called a stack.
+- **[080. AWS CDK (Cloud Development Kit)](08-infrastructure-as-code/080-cdk/README.md)** - The AWS CDK lets you define AWS infrastructure in a real programming language (TypeScript, Python, Java, C#, Go), then turns that code into CloudFormation templates and deploys them.
+- **[081. Terraform on AWS](08-infrastructure-as-code/081-terraform-on-aws/README.md)** - Terraform (and its open-source fork OpenTofu) is a cloud-neutral infrastructure-as-code tool: you write HCL files describing resources, run plan to preview and apply to build them, and it tracks them in a state file.
+- **[082. AWS SAM and Other IaC Options](08-infrastructure-as-code/082-sam-and-other-iac-options/README.md)** - SAM is a shorthand layer on top of CloudFormation for serverless apps (Lambda, API Gateway, DynamoDB). This topic also maps the other IaC tools (Pulumi, OpenTofu, Serverless Framework, SST) so you can choose.
 
 ### Section 09: CI/CD
-- 083. Cicd Concepts - _coming soon_
-- 084. Codebuild - _coming soon_
-- 085. Codepipeline And Codedeploy - _coming soon_
-- 086. Github Actions With Oidc - _coming soon_
-- 087. Deploy To Ecs And Eks - _coming soon_
+- **[083. CI/CD Concepts](09-cicd/083-cicd-concepts/README.md)** - CI/CD is the automatic path from "developer saves code" to "users run it": build, test, package, deploy. This topic explains the ideas and the AWS services that fill each step.
+- **[084. AWS CodeBuild](09-cicd/084-codebuild/README.md)** - CodeBuild is a managed build service. It starts a clean container, runs the commands in your buildspec (compile, test, build images), saves the output, and shuts down. You pay only for build time.
+- **[085. CodePipeline and CodeDeploy](09-cicd/085-codepipeline-and-codedeploy/README.md)** - CodePipeline is the conveyor belt that connects source, build, test and deploy steps. CodeDeploy is the worker at the end that rolls new versions onto EC2, Lambda or ECS safely.
+- **[086. GitHub Actions with OIDC](09-cicd/086-github-actions-with-oidc/README.md)** - OIDC lets a GitHub Actions workflow prove who it is to AWS and receive short-lived credentials, so you never store AWS access keys in GitHub. This is the recommended way to deploy from GitHub.
+- **[087. Deploying to ECS and EKS](09-cicd/087-deploy-to-ecs-and-eks/README.md)** - How a pipeline gets a new container image running on Amazon ECS or EKS: register the new version, roll it out safely, wait for health, and roll back if it fails.
 
 ### Section 10: Observability
-- 088. Cloudwatch Metrics And Dashboards - _coming soon_
-- 089. Cloudwatch Logs And Insights - _coming soon_
-- 090. Cloudwatch Alarms - _coming soon_
-- 091. Xray And Tracing - _coming soon_
-- 092. Cloudtrail - _coming soon_
-- 093. Aws Config - _coming soon_
-- 094. Synthetics And Canaries - _coming soon_
-- 095. Managed Prometheus Grafana And Opentelemetry - _coming soon_
+- **[088. CloudWatch Metrics and Dashboards](10-observability/088-cloudwatch-metrics-and-dashboards/README.md)** - CloudWatch Metrics are the numbers AWS (and your apps) record over time, like CPU percent or request count. Dashboards put those numbers on one screen so you can see health at a glance.
+- **[089. CloudWatch Logs and Logs Insights](10-observability/089-cloudwatch-logs-and-insights/README.md)** - CloudWatch Logs collects and stores the text logs your apps and AWS services write. Logs Insights is the search-and-math tool you use to find answers inside those logs.
+- **[090. CloudWatch Alarms](10-observability/090-cloudwatch-alarms/README.md)** - A CloudWatch alarm watches one metric (or a formula, or a log query) and changes state when a threshold is crossed, so it can notify you or trigger an automatic action like scaling.
+- **[091. X-Ray and Distributed Tracing](10-observability/091-xray-and-tracing/README.md)** - AWS X-Ray (now moving to OpenTelemetry-based instrumentation) follows one request as it travels through many services, so you can see where time is lost or where an error began.
+- **[092. CloudTrail](10-observability/092-cloudtrail/README.md)** - CloudTrail records who did what in your AWS account (every API call from the console, CLI and SDKs), so you can audit, investigate and prove compliance.
+- **[093. AWS Config](10-observability/093-aws-config/README.md)** - AWS Config records what your AWS resources look like and how they change over time, and checks them against rules (for example "no open SSH", "all S3 buckets encrypted") so you can prove compliance.
+- **[094. CloudWatch Synthetics and Canaries](10-observability/094-synthetics-and-canaries/README.md)** - CloudWatch Synthetics runs small scripts called canaries on a schedule that behave like a user, so you find out your site or API is broken before your customers do.
+- **[095. Managed Prometheus, Managed Grafana and OpenTelemetry](10-observability/095-managed-prometheus-grafana-and-opentelemetry/README.md)** - Amazon Managed Service for Prometheus stores container metrics, Amazon Managed Grafana draws dashboards, and OpenTelemetry is the open standard that collects the data. AWS runs the servers.
 
 ### Section 11: Security
-- 096. Kms - _coming soon_
-- 097. Secrets Manager And Parameter Store - _coming soon_
-- 098. Acm Certificates - _coming soon_
-- 099. Waf And Shield - _coming soon_
-- 100. Guardduty And Security Hub - _coming soon_
-- 101. Inspector And Macie - _coming soon_
-- 102. Network Firewall - _coming soon_
-- 103. Cognito - _coming soon_
+- **[096. AWS KMS (Key Management Service)](11-security/096-kms/README.md)** - AWS KMS creates and guards the encryption keys that protect your data in S3, EBS, RDS, Secrets Manager and hundreds of other services. You control who can use each key, and every use is logged.
+- **[097. Secrets Manager and Parameter Store](11-security/097-secrets-manager-and-parameter-store/README.md)** - Secrets Manager stores and automatically rotates sensitive values like database passwords and API keys. Parameter Store (in Systems Manager) holds configuration and cheap secrets in a simple tree.
+- **[098. ACM (AWS Certificate Manager)](11-security/098-acm-certificates/README.md)** - ACM issues, stores and automatically renews TLS certificates so your load balancers, CloudFront and API Gateway can serve HTTPS without you touching a certificate file.
+- **[099. WAF and Shield](11-security/099-waf-and-shield/README.md)** - AWS WAF filters web requests (SQL injection, bots, bad IPs, floods) in front of your site, and AWS Shield protects against DDoS floods. Use them on public web apps and APIs.
+- **[100. GuardDuty and Security Hub](11-security/100-guardduty-and-security-hub/README.md)** - GuardDuty watches your AWS account for signs of attack and raises findings. Security Hub collects findings from many security services, checks your setup against standards, and ranks what to fix first.
+- **[101. Inspector and Macie](11-security/101-inspector-and-macie/README.md)** - Inspector scans your servers, container images and Lambda functions for known software vulnerabilities. Macie scans your S3 buckets for sensitive data like names, card numbers and keys.
+- **[102. AWS Network Firewall](11-security/102-network-firewall/README.md)** - Network Firewall is a managed firewall that inspects traffic going in, out and between your VPCs, so you can filter by IP, port, domain name and attack signature. It sits in your network path.
+- **[103. Amazon Cognito](11-security/103-cognito/README.md)** - Cognito adds sign-up, sign-in, tokens and social login to your web or mobile app, and can give signed-in users temporary AWS credentials. It is for the customers of your app, not your staff.
 
 ### Section 12: Cost Management
-- 104. Cost Explorer And Cur - _coming soon_
-- 105. Budgets And Alerts - _coming soon_
-- 106. Savings Plans And Reserved Instances - _coming soon_
-- 107. Cost Optimization And Compute Optimizer - _coming soon_
+- **[104. Cost Explorer and CUR](12-cost-management/104-cost-explorer-and-cur/README.md)** - Cost Explorer is the AWS tool that charts and filters your spend. The Cost and Usage Report (CUR, now delivered through Data Exports) is the full line-by-line bill you query yourself.
+- **[105. Budgets and Alerts](12-cost-management/105-budgets-and-alerts/README.md)** - AWS Budgets lets you set a spending or usage limit and get alerts (or automatic actions) when you are close to it. It is your first line of defence against a surprise bill.
+- **[106. Savings Plans and Reserved Instances](12-cost-management/106-savings-plans-and-reserved-instances/README.md)** - Savings Plans and Reserved Instances are discounts you earn by promising AWS a steady amount of usage for 1 or 3 years. You use them once your workload is stable and you want to pay less than On-Demand prices.
+- **[107. Cost Optimization and Compute Optimizer](12-cost-management/107-cost-optimization-and-compute-optimizer/README.md)** - Cost optimization is the habit of paying only for what you need. Compute Optimizer is the AWS tool that studies your usage and tells you which resources are too big, too small or idle.
 
 ### Section 13: Data & Analytics
-- 108. Athena And Glue - _coming soon_
-- 109. Redshift - _coming soon_
-- 110. Emr - _coming soon_
-- 111. Kinesis Firehose And Msk - _coming soon_
-- 112. Lake Formation - _coming soon_
-- 113. Quicksight - _coming soon_
-- 114. Opensearch - _coming soon_
-- 115. Data Platform Architectures - _coming soon_
+- **[108. Athena and Glue](13-data-and-analytics/108-athena-and-glue/README.md)** - Athena lets you run SQL directly on files in S3 with no servers. Glue keeps the table catalog and runs the jobs that clean and convert your data. Together they are the base of a simple data lake.
+- **[109. Redshift](13-data-and-analytics/109-redshift/README.md)** - Amazon Redshift is AWS's managed data warehouse: a database built to run big analytical SQL queries over billions of rows fast. You use it for reports and dashboards over large, structured data.
+- **[110. EMR](13-data-and-analytics/110-emr/README.md)** - Amazon EMR is a managed service for running big-data frameworks like Apache Spark, Hive, Presto/Trino, Flink and Hadoop. You use it to process very large datasets in parallel, on servers, Kubernetes, or serverless.
+- **[111. Kinesis Firehose and MSK](13-data-and-analytics/111-kinesis-firehose-and-msk/README.md)** - Amazon Data Firehose (formerly Kinesis Data Firehose) delivers streaming data into S3, Redshift, OpenSearch and more with no code. Amazon MSK is managed Apache Kafka for building real-time streaming platforms.
+- **[112. Lake Formation](13-data-and-analytics/112-lake-formation/README.md)** - AWS Lake Formation is the permission and governance layer for your S3 data lake. It lets you say who can see which databases, tables, columns and rows, in one place, instead of juggling S3 and IAM policies.
+- **[113. QuickSight](13-data-and-analytics/113-quicksight/README.md)** - Amazon QuickSight is AWS's cloud business-intelligence (BI) tool: you connect data, build charts and dashboards in the browser, and share them with a team. It is now branded Quick Sight inside the Amazon Quick Suite family.
+- **[114. Amazon OpenSearch Service](13-data-and-analytics/114-opensearch/README.md)** - Amazon OpenSearch Service runs managed OpenSearch clusters for full-text search, log analytics and vector search, so you get fast search over lots of data without running servers yourself.
+- **[115. Data Platform Architectures](13-data-and-analytics/115-data-platform-architectures/README.md)** - How to combine S3, Glue, Athena, Redshift, Kinesis, Lake Formation and QuickSight into one data platform: data lake, warehouse, lakehouse, streaming and data mesh, and how to choose.
 
 ### Section 14: Reliability Engineering
-- 116. Sli Slo Sla And Error Budgets - _coming soon_
-- 117. Incident Management - _coming soon_
-- 118. Disaster Recovery - _coming soon_
-- 119. Chaos Engineering With Fis - _coming soon_
-- 120. Resilience Hub And Backup Strategy - _coming soon_
+- **[116. SLIs, SLOs, SLAs and Error Budgets](14-reliability-engineering/116-sli-slo-sla-and-error-budgets/README.md)** - A simple way to measure how reliable your service is, promise a target, and decide how much risk you can still take, using CloudWatch and other AWS tools to track it.
+- **[117. Incident Management](14-reliability-engineering/117-incident-management/README.md)** - How to detect, respond to, fix and learn from outages on AWS: on-call, roles, runbooks, status updates and blameless postmortems, plus the AWS tools that help (CloudWatch, SNS, Chatbot, SSM, OpsCenter).
+- **[118. Disaster Recovery on AWS](14-reliability-engineering/118-disaster-recovery/README.md)** - Disaster recovery (DR) is your plan and setup to get a workload running again after a big failure, using four strategies from cheap backups to full multi-Region active/active, chosen by RTO and RPO.
+- **[119. Chaos Engineering with AWS Fault Injection Service (FIS)](14-reliability-engineering/119-chaos-engineering-with-fis/README.md)** - AWS Fault Injection Service (FIS) lets you safely break things on purpose, such as stopping instances or failing a database, to prove your app survives before a real failure does it for you.
+- **[120. Resilience Hub and Backup Strategy](14-reliability-engineering/120-resilience-hub-and-backup-strategy/README.md)** - AWS Resilience Hub checks whether your application can meet its recovery goals, and a good backup strategy (AWS Backup, 3-2-1, immutable vaults, restore tests) makes sure you can actually recover your data.
 
 ### Section 15: AI & Machine Learning
-- 121. Sagemaker Overview - _coming soon_
-- 122. Bedrock And Generative Ai - _coming soon_
-- 123. Rag With Bedrock Knowledge Bases - _coming soon_
-- 124. Ml Pipelines And Mlops - _coming soon_
-- 125. Pretrained Ai Services - _coming soon_
+- **[121. Amazon SageMaker AI Overview](15-ai-and-machine-learning/121-sagemaker-overview/README.md)** - Amazon SageMaker AI is AWS's managed platform to prepare data, build, train, tune and deploy machine learning models without running the servers yourself.
+- **[122. Bedrock and Generative AI](15-ai-and-machine-learning/122-bedrock-and-generative-ai/README.md)** - Amazon Bedrock gives you many foundation models (text, image, embeddings) through one managed API, with no servers to run. Use it to add chat, summaries, extraction and agents to your apps.
+- **[123. RAG with Bedrock Knowledge Bases](15-ai-and-machine-learning/123-rag-with-bedrock-knowledge-bases/README.md)** - RAG lets a language model answer from YOUR documents. Bedrock Knowledge Bases manages the loading, chunking, embedding, vector search and prompting for you.
+- **[124. ML Pipelines and MLOps](15-ai-and-machine-learning/124-ml-pipelines-and-mlops/README.md)** - MLOps is DevOps for machine learning: automate data prep, training, testing, deployment and monitoring so models ship reliably. On AWS this is mostly SageMaker Pipelines plus a model registry.
+- **[125. Pretrained AI Services](15-ai-and-machine-learning/125-pretrained-ai-services/README.md)** - Ready-made AWS AI APIs (Rekognition, Textract, Transcribe, Polly, Translate, Comprehend and more) that do one job well with no model training. Use them when the task is narrow and well known.
 
 ### Section 16: Architecture & Migration
-- 126. Well Architected Framework - _coming soon_
-- 127. Choosing Compute And Services - _coming soon_
-- 128. Landing Zone And Multi Account Strategy - _coming soon_
-- 129. High Availability And Multi Region - _coming soon_
-- 130. Hybrid And Multicloud - _coming soon_
-- 131. Migration Strategies - _coming soon_
-- 132. Reference Architectures - _coming soon_
-- 133. Service Mapping Aws Gcp Azure - _coming soon_
-- 134. Certification Roadmap - _coming soon_
+- **[126. Well-Architected Framework](16-architecture-and-migration/126-well-architected-framework/README.md)** - AWS's checklist of good design habits, grouped into six pillars. Use it to review a workload, find risks early and compare design choices in a common language.
+- **[127. Choosing Compute and Services](16-architecture-and-migration/127-choosing-compute-and-services/README.md)** - A practical decision guide for picking the right AWS compute, database, storage, messaging and integration services for a workload, using clear questions instead of guesswork.
+- **[128. Landing Zone and Multi-Account Strategy](16-architecture-and-migration/128-landing-zone-and-multi-account-strategy/README.md)** - A landing zone is a secure, pre-configured multi-account AWS foundation (accounts, guardrails, logging, identity). Build it first so every workload starts safe and governed.
+- **[129. High Availability and Multi-Region](16-architecture-and-migration/129-high-availability-and-multi-region/README.md)** - How to keep an AWS system running through failures: spread across Availability Zones for high availability, and across Regions when you must survive a whole-Region problem. Includes the trade-offs and costs.
+- **[130. Hybrid and Multicloud](16-architecture-and-migration/130-hybrid-and-multicloud/README.md)** - Hybrid means running some workloads in your own data center and some on AWS, connected together. Multicloud means using more than one cloud provider. Learn the AWS tools and when each approach is wise.
+- **[131. Migration Strategies](16-architecture-and-migration/131-migration-strategies/README.md)** - The 7 Rs are seven ways to move an application to AWS, from "turn it off" to "rebuild it". Learn how to pick one per app, plan the phases, and avoid the classic failures.
+- **[132. Reference Architectures](16-architecture-and-migration/132-reference-architectures/README.md)** - Proven blueprints for common AWS systems: a three-tier web app, serverless API, event-driven pipeline, container platform, data lake and a multi-region app. Use them as starting points, not scripture.
+- **[133. Service Mapping: AWS, GCP, Azure](16-architecture-and-migration/133-service-mapping-aws-gcp-azure/README.md)** - A cheat sheet that maps each AWS service to its closest Google Cloud and Azure equivalent, plus the key differences so you do not assume they behave the same.
+- **[134. Certification Roadmap](16-architecture-and-migration/134-certification-roadmap/README.md)** - A practical map of AWS certifications (Foundational to Specialty), which to take first, how to study using this repo, and how to prepare for the exam day. Names and exams change, so verify on the AWS site.

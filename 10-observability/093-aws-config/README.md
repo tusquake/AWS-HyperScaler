@@ -287,7 +287,7 @@ Packs report one **compliance score** and are billed per conformance-pack evalua
 
 | With | How |
 |---|---|
-| **CloudTrail** | CTI links "who did it" to Config's "what changed" |
+| **CloudTrail** | CloudTrail links "who did it" to Config's "what changed" |
 | **Systems Manager** | Remediation runbooks; Config can also record SSM managed instance inventory |
 | **Security Hub** | Uses Config rules for many compliance checks (Config must be on) |
 | **EventBridge / SNS** | Alerting on compliance change |
